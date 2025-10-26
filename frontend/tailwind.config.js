@@ -70,6 +70,16 @@ module.exports = {
   				to: {
   					height: '0'
   				}
+  			},
+  			'fog-drift': {
+  				'0%, 100%': { transform: 'translate(0, 0) scale(1)' },
+  				'25%': { transform: 'translate(-5%, 5%) scale(1.1)' },
+  				'50%': { transform: 'translate(5%, -5%) scale(0.9)' },
+  				'75%': { transform: 'translate(-3%, 3%) scale(1.05)' }
+  			},
+  			'flicker': {
+  				'0%, 100%': { opacity: '1' },
+  				'50%': { opacity: '0.8' }
   			}
   		},
   		animation: {
