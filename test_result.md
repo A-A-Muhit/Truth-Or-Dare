@@ -101,3 +101,112 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the T or D Horror website - a horror-themed Truth or Dare game with landing page, verification modal, mode selection, game pages (4 Boys and 2 Boys & 2 Girls), and admin panel functionality"
+
+frontend:
+  - task: "Landing Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/LandingPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Landing page with horror title, admin button, verify button, and verification modal"
+
+  - task: "Verification Modal"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/LandingPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Modal with 4 file upload inputs, submit functionality, and navigation to mode-selection"
+
+  - task: "Mode Selection Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ModeSelection.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Two mode cards (4 Boys and 2 Boys & 2 Girls) should be clickable"
+
+  - task: "4 Boys Game Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/FourBoysGame.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Truth/Dare tabs, flip card with skull icon, flip card button functionality"
+
+  - task: "2 Boys & 2 Girls Game Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/TwoByTwoGame.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Two columns (Boys/Girls), independent flip cards, Truth/Dare tabs"
+
+  - task: "Admin Login Modal"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/AdminLoginModal.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Password modal, wrong password handling, correct password (admin2.0) navigation"
+
+  - task: "Admin Panel"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/AdminPanel.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - Boys/Girls tabs, Truth/Dare sections, CRUD operations, logout functionality"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+
+test_plan:
+  current_focus:
+    - "Landing Page"
+    - "Verification Modal"
+    - "Mode Selection Page"
+    - "4 Boys Game Page"
+    - "2 Boys & 2 Girls Game Page"
+    - "Admin Login Modal"
+    - "Admin Panel"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "sequential"
+
+agent_communication:
+    - agent: "testing"
+      message: "Starting comprehensive testing of T or D Horror website. Will test all pages and functionalities as requested in the review."
